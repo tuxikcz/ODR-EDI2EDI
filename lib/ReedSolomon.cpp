@@ -24,6 +24,7 @@
    along with ODR-DabMux.  If not, see <http://www.gnu.org/licenses/>.
    */
 
+#include <cstdint> //Raspberry Pi OS support
 #include "ReedSolomon.h"
 #include <vector>
 #include <algorithm>
